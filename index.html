@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="description" content="AGP LLP – Ottawa Criminal Defence Lawyers. Over 20 years of experience. Expert defence for DUI, bail hearings, appeals, assault, sexual assault, and homicide. Trusted by Best Lawyers®.">
+  <title>AGP LLP | Premier Criminal Defence Lawyers Ottawa</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --deep-navy: #0b1a2e;
+      --rich-gold: #c49a45;
+      --accent-burgundy: #8b2c3e;
+      --soft-charcoal: #2c3e4e;
+      --light-bg: #f8fafc;
+      --pure-white: #ffffff;
+      --off-white: #fefcf5;
+      --shadow-sm: 0 10px 30px -12px rgba(0, 0, 0, 0.1);
+      --shadow-md: 0 20px 35px -10px rgba(0, 0, 0, 0.15);
+      --transition: all 0.3s ease;
+    }
+
+    body {
+      font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, 'Roboto', sans-serif;
+      background-color: var(--light-bg);
+      color: #1f2a3e;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* header / navigation */
+    .top-bar {
+      background: var(--deep-navy);
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(0px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+      flex-wrap: wrap;
+    }
+
+    .logo h2 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      background: linear-gradient(135deg, #ffffff, #e0cba0);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .logo p {
+      font-size: 0.75rem;
+      letter-spacing: 1px;
+      color: #c49a45;
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #f0f2f5;
+      text-decoration: none;
+      font-weight: 500;
+      transition: var(--transition);
+      font-size: 1rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--rich-gold);
+    }
+
+    /* buttons */
+    .btn-primary {
+      display: inline-block;
+      background: var(--rich-gold);
+      color: var(--deep-navy);
+      padding: 12px 28px;
+      border-radius: 40px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: var(--transition);
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background: #dbb067;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+      color: #0b1a2e;
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      border: 1.5px solid var(--rich-gold);
+      color: white;
+      padding: 10px 24px;
+      border-radius: 40px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    .btn-outline-light:hover {
+      background: var(--rich-gold);
+      color: var(--deep-navy);
+    }
+
+    /* hero section with image from website background */
+    .hero {
+      background: linear-gradient(105deg, rgba(11,26,46,0.88) 0%, rgba(11,26,46,0.75) 100%), 
+                  url('https://www.agpllp.ca/wp-content/uploads/2024/01/criminal-appeal-lawyer.webp');
+      background-size: cover;
+      background-position: center 30%;
+      padding: 5rem 0 6rem 0;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 750px;
+    }
+
+    .hero h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero .badge {
+      background: rgba(196, 154, 69, 0.2);
+      backdrop-filter: blur(4px);
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 1rem;
+      border-left: 3px solid var(--rich-gold);
+    }
+
+    /* about section */
+    .section-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--deep-navy);
+      margin-bottom: 1rem;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title:after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 0;
+      width: 70px;
+      height: 3px;
+      background: var(--rich-gold);
+    }
+
+    .about-grid {
+      display: flex;
+      gap: 2.5rem;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+    }
+
+    .about-text {
+      flex: 2;
+    }
+
+    .about-image {
+      flex: 1.2;
+    }
+
+    .about-image img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: var(--shadow-md);
+      object-fit: cover;
+    }
+
+    /* practice areas grid */
+    .practice-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 2rem;
+      margin: 2.5rem 0;
+    }
+
+    .practice-card {
+      background: var(--pure-white);
+      border-radius: 20px;
+      padding: 1.8rem;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #e9edf2;
+    }
+
+    .practice-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--rich-gold);
+    }
+
+    .practice-icon {
+      font-size: 2.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .practice-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 0.75rem;
+      color: var(--deep-navy);
+    }
+
+    /* team highlight */
+    .team-section {
+      background: var(--off-white);
+      padding: 3rem 0;
+      border-radius: 32px;
+      margin: 2rem 0;
+    }
+
+    .testimonial-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 24px;
+      box-shadow: var(--shadow-sm);
+      margin-top: 2rem;
+      border-left: 6px solid var(--rich-gold);
+    }
+
+    .testimonial-text {
+      font-style: italic;
+      font-size: 1rem;
+      color: #2d3e50;
+    }
+
+    .testimonial-author {
+      margin-top: 1rem;
+      font-weight: 700;
+      color: var(--deep-navy);
+    }
+
+    /* contact & map */
+    .contact-section {
+      background: var(--deep-navy);
+      color: white;
+      border-radius: 32px;
+      padding: 2.5rem;
+      margin: 3rem 0;
+    }
+
+    .contact-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .contact-info-block {
+      flex: 1;
+    }
+
+    .map-container {
+      flex: 1.2;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+
+    iframe {
+      width: 100%;
+      height: 300px;
+      border: 0;
+      display: block;
+    }
+
+    /* Article styling */
+    .full-article {
+      background: white;
+      border-radius: 28px;
+      padding: 2rem;
+      margin: 2rem 0;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+    
+    .full-article:hover {
+      box-shadow: var(--shadow-md);
+    }
+    
+    .full-article h2 {
+      color: var(--deep-navy);
+      font-size: 1.9rem;
+      margin-bottom: 0.75rem;
+    }
+    
+    .full-article h3 {
+      color: var(--deep-navy);
+      margin: 1.5rem 0 1rem 0;
+      font-size: 1.4rem;
+    }
+    
+    .full-article h4 {
+      color: var(--rich-gold);
+      margin: 1.2rem 0 0.5rem 0;
+      font-size: 1.2rem;
+    }
+    
+    .article-meta {
+      color: #6c757d;
+      border-bottom: 1px solid #e9ecef;
+      padding-bottom: 1rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    
+    .article-content {
+      line-height: 1.8;
+      font-size: 1.05rem;
+      color: #2c3e4e;
+    }
+    
+    .article-content p {
+      margin-bottom: 1.2rem;
+    }
+    
+    .article-content ul, .article-content ol {
+      margin: 1rem 0 1rem 2rem;
+    }
+    
+    .article-content li {
+      margin-bottom: 0.5rem;
+    }
+    
+    .article-content blockquote {
+      border-left: 4px solid var(--rich-gold);
+      padding-left: 1.2rem;
+      margin: 1.5rem 0;
+      font-style: italic;
+      color: #495057;
+    }
+    
+    .article-content img {
+      max-width: 100%;
+      border-radius: 16px;
+      margin: 1.5rem 0;
+    }
+    
+    .article-disclaimer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid #e9ecef;
+      font-size: 0.85rem;
+      color: #6c757d;
+    }
+
+    .footer {
+      background: #0c1423;
+      color: #ccd6f0;
+      padding: 2.5rem 0;
+      margin-top: 3rem;
+    }
+
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .footer-col h4 {
+      color: var(--rich-gold);
+      margin-bottom: 1rem;
+    }
+
+    .copyright {
+      text-align: center;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 2rem;
+      margin-top: 2rem;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 780px) {
+      .navbar {
+        flex-direction: column;
+        gap: 0.8rem;
+      }
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+      .section-title {
+        font-size: 1.8rem;
+      }
+      .contact-flex {
+        flex-direction: column;
+      }
+      .full-article {
+        padding: 1.25rem;
+      }
+      .full-article h2 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="container navbar">
+    <div class="logo">
+      <h2>AGP LLP</h2>
+      <p>CRIMINAL DEFENCE · OTTAWA</p>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#practice">Practice Areas</a></li>
+      <li><a href="#articles">Articles</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+  <div class="container hero-content">
+    <div class="badge">🔥 Over 20 Years of Trusted Defence</div>
+    <h1>Criminal & DUI Lawyers<br>Fighting for Your Rights</h1>
+    <p style="font-size:1.2rem; margin-bottom: 1.8rem; opacity:0.95;">Experienced trial counsel delivering aggressive, strategic defence. Recognized by Best Lawyers® & Canadian Lawyer Magazine.</p>
+    <a href="tel:+16132359779" class="btn-primary" style="margin-right: 1rem;">📞 Call (613) 235-9779</a>
+    <a href="#contact" class="btn-outline-light">Free Consultation →</a>
+  </div>
+</section>
+
+<!-- About + Recognition from real website content -->
+<div class="container" id="about">
+  <div class="about-grid">
+    <div class="about-text">
+      <span class="section-title">About AGP LLP</span>
+      <p style="margin: 1.5rem 0 1rem 0; font-size:1.05rem;">Established in Ottawa two decades ago, our firm was founded on the principle that every client deserves an intelligent and resolute defence. AGP LLP is recognized by <strong>Best Lawyers®</strong> and named by <strong>Canadian Lawyer Magazine</strong> as one of the Top 5 Criminal Law Boutiques in Ottawa/Montreal.</p>
+      <p>Each partner brings depth of knowledge, strategic judgment, and superior courtroom expertise. From bail hearings to Supreme Court appeals, we stand with you every step.</p>
+      <div style="margin-top: 2rem;">
+        <a href="#practice" class="btn-primary" style="background: var(--deep-navy); color: white;">Explore our expertise →</a>
+      </div>
+    </div>
+    <div class="about-image">
+      <img src="https://www.agpllp.ca/wp-content/uploads/2024/01/drug-trafficking.webp" alt="AGP trial lawyers in court">
+    </div>
+  </div>
+</div>
+
+<!-- Practice Areas: directly from the original site's service list -->
+<div class="container" id="practice">
+  <span class="section-title">Comprehensive Criminal Defence</span>
+  <p style="margin-top: 0.8rem; font-size: 1.05rem; color: #2c3e4e;">From theft to homicide, from bail to appeal — we protect your rights, reputation, and future.</p>
+
+  <div class="practice-grid">
+    <div class="practice-card"><div class="practice-icon">⚖️</div><h3>Appeals</h3><p>Expert appellate advocacy, including Supreme Court of Canada appeals. Mastery of written and oral persuasion.</p></div>
+    <div class="practice-card"><div class="practice-icon">🥊</div><h3>Assault & Domestic</h3><p>Aggressive defence for all assault charges, domestic allegations — safeguarding your family & liberty.</p></div>
+    <div class="practice-card"><div class="practice-icon">🔓</div><h3>Bail Hearings</h3><p>Get released quickly & build a strong defence from freedom. Experienced bail strategists.</p></div>
+    <div class="practice-card"><div class="practice-icon">🍷🚗</div><h3>DUI / Impaired Driving</h3><p>Protect your licence & future. Fighting administrative penalties and criminal convictions.</p></div>
+    <div class="practice-card"><div class="practice-icon">💊</div><h3>Drug Offences</h3><p>From possession to trafficking — challenge unlawful searches and constitutional violations.</p></div>
+    <div class="practice-card"><div class="practice-icon">🕊️</div><h3>Homicide & Serious Crimes</h3><p>Every partner has defended murder cases and secured acquittals. Highest-level defence.</p></div>
+    <div class="practice-card"><div class="practice-icon">🛡️</div><h3>Sexual Assault</h3><p>Compassionate, fierce representation for sensitive allegations with severe consequences.</p></div>
+    <div class="practice-card"><div class="practice-icon">💼</div><h3>White Collar Crimes</h3><p>Protect your career and reputation from fraud, breach of trust, and corporate allegations.</p></div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- ========== 📝 COMPLETE ARTICLE SECTION ===================== -->
+<!-- ========== PASTE YOUR ARTICLE CONTENT BELOW ================ -->
+<!-- ============================================================ -->
+
+<section id="articles">
+  <div class="container">
+    <span class="section-title">Legal Insights & Expert Analysis</span>
+    <p style="margin-top: 0.8rem; color: #2c3e4e;">Stay informed with the latest criminal law developments in Canada</p>
+
+    <!-- ========== 👇👇👇 PASTE YOUR FULL ARTICLE INSIDE THIS BLOCK 👇👇👇 ========== -->
+  <h1>Why Hiring a Skilled Criminal Defence Team Matters in Ottawa</h1>
+
+<p>Facing criminal charges can be one of the most stressful experiences in a person’s life. Whether someone is accused of impaired driving, assault, fraud, theft, or another offence, the outcome of the case can affect employment opportunities, family relationships, travel privileges, and personal reputation for years to come. This is why choosing the right legal representation is extremely important. Individuals searching for a trusted <a href="https://www.agpllp.ca/"><strong>criminal lawyer ottawa</strong></a> often look for a law firm that understands both the legal system and the emotional pressure clients face during criminal proceedings. AGP LLP has built a reputation for providing dedicated legal guidance, strategic defence planning, and strong courtroom advocacy for individuals dealing with complex criminal matters.</p>
+
+<p>Criminal law in Canada is highly detailed, and every case requires careful analysis. A small mistake during an investigation or trial can significantly impact the final result. Experienced defence lawyers know how to review police conduct, examine evidence, identify Charter violations, and challenge weak prosecution arguments. AGP LLP focuses on protecting the rights of clients at every stage of the legal process. From the first consultation to courtroom representation, the firm works to ensure each client receives fair treatment under Canadian law.</p>
+
+<p>One of the most important aspects of criminal defence is early intervention. Many people make the mistake of waiting too long before speaking with a lawyer. However, obtaining legal advice immediately after an arrest or investigation can make a substantial difference. Defence counsel can communicate with police on behalf of the accused, prevent self-incriminating statements, and begin gathering evidence before crucial details are lost. AGP LLP understands the urgency of criminal matters and helps clients take immediate steps to protect their legal position.</p>
+
+<p>Ottawa’s legal environment involves various courts, procedures, and prosecutorial practices that require local experience and familiarity. Criminal cases often move quickly, and deadlines must be carefully managed. Missing court appearances or failing to meet procedural requirements can create additional legal complications. AGP LLP assists clients in navigating the criminal justice system while explaining legal concepts in a clear and understandable manner. This personalized support allows individuals to make informed decisions about their defence strategy.</p>
+
+<h2>The Importance of a Strong Criminal Defence Strategy</h2>
+
+<p>Every criminal case is unique, which means there is no universal defence approach that works for all situations. Effective defence strategies depend on the specific facts, witness statements, evidence, and legal circumstances surrounding each charge. AGP LLP carefully examines every detail of a case to identify weaknesses in the prosecution’s argument and opportunities for defence. This attention to detail often plays a critical role in achieving reduced charges, withdrawals, acquittals, or favourable resolutions.</p>
+
+<p>Many criminal cases involve evidence gathered by police during searches, traffic stops, interviews, or surveillance operations. Canadian law provides individuals with constitutional protections under the Charter of Rights and Freedoms. If law enforcement officers violate these rights, certain evidence may become inadmissible in court. Defence lawyers must understand how to challenge unlawful searches, improper detentions, or procedural errors. AGP LLP works diligently to ensure that clients’ rights are protected throughout the legal process.</p>
+
+<p>Witness credibility is another important factor in criminal proceedings. In some cases, the prosecution relies heavily on witness testimony that may be inconsistent, unreliable, or influenced by external factors. A skilled defence lawyer knows how to cross-examine witnesses effectively and expose weaknesses in their statements. AGP LLP prepares thoroughly for hearings and trials to ensure that every piece of evidence is carefully scrutinized before the court.</p>
+
+<p>Plea negotiations can also be a critical part of criminal defence. Not every case proceeds to trial, and in some situations, negotiating with prosecutors may lead to reduced penalties or alternative resolutions. However, plea agreements should only be considered after fully evaluating the strength of the evidence and potential legal outcomes. AGP LLP provides honest legal advice to help clients understand the risks and benefits of every available option before making important decisions.</p>
+
+<h2>Defending Against Impaired Driving Charges</h2>
+
+<p>Impaired driving remains one of the most common criminal offences in Ontario. Convictions can lead to severe penalties, including fines, licence suspensions, criminal records, increased insurance rates, and even imprisonment. Many individuals underestimate the seriousness of impaired driving allegations until they experience the consequences firsthand. AGP LLP assists clients facing charges related to alcohol, drugs, roadside testing, and refusal offences.</p>
+
+<p>Impaired driving cases often involve highly technical evidence, including breathalyzer results, field sobriety tests, police observations, and laboratory reports. Defence lawyers must understand how testing equipment operates and whether proper procedures were followed during the investigation. Even minor inconsistencies in the administration of tests can affect the reliability of the evidence presented in court. AGP LLP carefully reviews every aspect of impaired driving cases to determine whether legal challenges can be raised.</p>
+
+<p>Many people charged with impaired driving have no previous criminal record and are unfamiliar with the legal process. The emotional and financial stress associated with these charges can be overwhelming. AGP LLP works closely with clients to explain their rights, outline possible legal outcomes, and develop practical defence strategies tailored to the circumstances of the case.</p>
+
+<h2>Legal Representation for Assault and Violent Crime Charges</h2>
+
+<p>Assault allegations can arise from a wide variety of situations, including domestic disputes, bar incidents, workplace conflicts, or misunderstandings. Even relatively minor assault charges can have lasting effects on employment, immigration status, and personal relationships. AGP LLP represents individuals facing assault-related allegations while ensuring that every client receives fair representation and due process.</p>
+
+<p>Violent crime cases often depend heavily on witness testimony and conflicting accounts of events. In some situations, self-defence, mistaken identity, or lack of intent may become central issues in the case. Defence lawyers must carefully analyze medical records, surveillance footage, communications, and witness statements to build a comprehensive defence. AGP LLP approaches these cases with detailed preparation and strategic legal advocacy.</p>
+
+<p>Domestic assault cases present additional legal complexities because they frequently involve protective orders, family considerations, and strict bail conditions. Individuals accused of domestic offences may suddenly find themselves unable to return home or communicate with loved ones. AGP LLP helps clients understand these restrictions while working toward practical legal solutions that protect their rights and future.</p>
+
+<h2>Why Experience Matters in Criminal Law</h2>
+
+<p>Criminal law requires more than general legal knowledge. Defence lawyers must possess courtroom experience, negotiation skills, procedural understanding, and the ability to respond quickly under pressure. The stakes in criminal cases are often extremely high, especially when a conviction may result in incarceration or a permanent criminal record. AGP LLP provides clients with experienced representation designed to address both immediate legal concerns and long-term consequences.</p>
+
+<p>An experienced defence lawyer understands how prosecutors build cases and what evidence courts consider persuasive. This knowledge allows defence counsel to anticipate challenges, identify opportunities, and prepare stronger legal arguments. AGP LLP focuses on detailed case preparation because thorough preparation often leads to better outcomes during negotiations and trials.</p>
+
+<p>Communication is another essential component of effective criminal defence. Clients deserve clear explanations regarding court procedures, legal terminology, timelines, and potential outcomes. AGP LLP prioritizes client communication and ensures individuals remain informed throughout every stage of their case. This supportive approach helps reduce uncertainty and allows clients to participate confidently in their defence.</p>
+
+<h2>Protecting Your Future After Criminal Charges</h2>
+
+<p>A criminal conviction can affect nearly every aspect of a person’s future. Employment opportunities, professional licensing, travel access, educational goals, and immigration matters may all be impacted by a criminal record. Because of these long-term consequences, it is important to approach criminal defence with seriousness and urgency. AGP LLP understands the importance of protecting both the immediate legal interests and future stability of clients facing criminal allegations.</p>
+
+<p>In many situations, defence lawyers can pursue alternative outcomes that minimize long-term damage. Depending on the circumstances, options such as diversion programs, peace bonds, conditional discharges, or negotiated resolutions may be available. These alternatives can sometimes help individuals avoid permanent criminal records while still resolving legal matters responsibly. AGP LLP evaluates every available legal avenue to determine the most beneficial strategy for each client.</p>
+
+<p>Criminal proceedings can feel intimidating, especially for individuals encountering the justice system for the first time. Having knowledgeable legal counsel provides reassurance, guidance, and advocacy during difficult situations. AGP LLP remains committed to defending the rights of clients while delivering professional legal representation tailored to the unique facts of every case.</p>
+
+<p>Choosing the right defence lawyer is one of the most important decisions a person can make after being charged with a criminal offence. Strong legal representation can influence the direction of a case, challenge improper evidence, and help individuals move forward with greater confidence. By combining legal knowledge, courtroom experience, and client-focused service, AGP LLP continues to support individuals in Ottawa who require reliable criminal defence representation.</p>  
+   
+        <!-- END OF YOUR ARTICLE CONTENT -->
+      </div>
+
+   
+</section>
+
+<!-- ============================================================ -->
+<!-- ========== END OF ARTICLE SECTION ========================== -->
+<!-- ============================================================ -->
+
+<!-- TESTIMONIALS -->
+<div class="container team-section">
+  <span class="section-title">What Our Clients Say</span>
+  <div style="display: grid; gap: 1.5rem; margin-top: 2rem;">
+    <div class="testimonial-card">
+      <p class="testimonial-text">“When I faced a challenging legal situation, AGP LLP provided exceptional legal support, compassion, and clear communication. They made a significant difference. It's clear why they're considered among the best in Ottawa.”</p>
+      <p class="testimonial-author">— Samantha H.</p>
+    </div>
+    <div class="testimonial-card">
+      <p class="testimonial-text">“After being charged with DUI, the team at AGP LLP navigated complexities with a thorough approach, leading to a favourable outcome. Their professionalism was a beacon of hope.”</p>
+      <p class="testimonial-author">— Derek T.</p>
+    </div>
+    <div class="testimonial-card">
+      <p class="testimonial-text">“Facing a white-collar crime, my reputation and career were at stake. AGP's defence team provided robust legal acumen, resulting in a favourable resolution that protected my future.”</p>
+      <p class="testimonial-author">— R. G.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Contact & Map -->
+<div class="container" id="contact">
+  <div class="contact-section">
+    <div class="contact-flex">
+      <div class="contact-info-block">
+        <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem;">📍 Reach AGP LLP</h2>
+        <p style="font-size: 1.1rem; margin-bottom: 1.2rem;"><em>“Delivering passionate and principled legal advocacy when it matters most.”</em></p>
+        <div style="margin: 1.5rem 0;">
+          <p style="display: flex; align-items: center; gap: 0.8rem; margin-bottom: 0.8rem;">📞 <strong>Phone:</strong> <a href="tel:+16132359779" style="color: #e0cba0; text-decoration: none;">+1 613-235-9779</a></p>
+          <p>🏛️ <strong>Address:</strong> 116 Lisgar Street, Suite 200, Ottawa, ON K2P 0C2</p>
+          <p>⚖️ Serving clients across Ontario & Canada — 24/7 availability for urgent bail matters.</p>
+        </div>
+        <a href="tel:+16132359779" class="btn-primary" style="background: var(--rich-gold); color: #0b1a2e;">Call Now for Emergency Defence</a>
+      </div>
+      <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2800.500904244579!2d-75.6930534!3d45.4194031!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce05a983ee7d1b%3A0xa192936f88efee3!2sAGP%20LLP%20Ottawa%20Criminal%20Lawyers!5e0!3m2!1sen!2s!4v1763229555186!5m2!1sen!2s" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="AGP LLP Ottawa location map"></iframe>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Recognition banner -->
+<div class="container">
+  <div style="background: #eef2f7; padding: 2rem; border-radius: 28px; text-align: center; margin: 1rem 0 2rem;">
+    <h3 style="color: #0b1a2e; font-weight: 700;">Top-tier Criminal Boutique — Recognized by Best Lawyers® & Canadian Lawyer Magazine</h3>
+    <p style="margin-top: 0.5rem;">Our partners have successfully defended matters at all court levels including the Supreme Court of Canada. Proven track record in complex criminal law.</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>AGP LLP</h4>
+        <p>Ottawa's premier criminal defence firm. Founded on resolute, intelligent representation. Over 20 years of trial experience.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Practice Areas</h4>
+        <p>DUI / Impaired Driving<br>Assault & Domestic Violence<br>Drug & Firearm Offences<br>Sexual Assault & Homicide<br>White Collar & Appeals</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>📞 +1 613-235-9779<br>📍 116 Lisgar Street, Suite 200<br>Ottawa, ON K2P 0C2<br>📧 contact@agpllp.ca</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; 2025 AGP LLP — Criminal Defence Lawyers Ottawa. All rights reserved. | The information on this site is not legal advice.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- smooth scroll -->
+<script>
+  document.querySelectorAll('.nav-links a, .btn-primary[href^="#"], .btn-outline-light[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const targetId = this.getAttribute('href');
+      if(targetId && targetId.startsWith('#')) {
+        const targetElem = document.querySelector(targetId);
+        if(targetElem) {
+          e.preventDefault();
+          targetElem.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
